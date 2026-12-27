@@ -1,5 +1,15 @@
 # fujinet-network for the ZX Spectrum + Spectranet
 
+> **Made with AI:** most of this project was built together with Claude, Anthropic's AI assistant:
+> much of the code, the documentation and the texts. The idea, the testing and the decisions about
+> what goes in are mine. If you'd rather not spend your time on AI-assisted work, that's completely
+> fine - thanks for stopping by!
+
+> **Not an official FujiNet project.** This is a private experiment, not made or endorsed by the FujiNet
+> team: a try to use the same network code on the ZX Spectrum as on the machines that have a FujiNet, for
+> example in [Quest of the Four](https://github.com/joergr72idb/quest-of-the-four), where all clients
+> share one C core. The official project is [fujinet.online](https://fujinet.online/).
+
 The network functions of FujiNet's [fujinet-lib](https://github.com/FujiNetWIFI/fujinet-lib)
 for the **ZX Spectrum** with the **Spectranet** Ethernet interface, in C for z88dk. A program
 written for the FujiNet on the Atari, C64 or Apple II uses the same calls on the Spectrum:
